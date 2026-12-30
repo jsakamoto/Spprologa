@@ -13,6 +13,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Spprologa.Test", "Spprologa
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "- Solution Items -", "- Solution Items -", "{E7B92935-97C9-4E87-BE43-393140AE6F27}"
 	ProjectSection(SolutionItems) = preProject
+		.github\workflows\actions.lock = .github\workflows\actions.lock
 		.github\workflows\gh-pages.yml = .github\workflows\gh-pages.yml
 		.github\workflows\unit-tests.yml = .github\workflows\unit-tests.yml
 	EndProjectSection
