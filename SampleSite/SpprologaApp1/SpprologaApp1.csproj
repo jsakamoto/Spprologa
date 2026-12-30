@@ -26,4 +26,9 @@
   </ItemGroup>
 
   <!-- This sample source codes are distributed under The Unlicense. (https://unlicense.org/) -->
+  <ItemGroup>
+    <!-- Newer SDKs trim this assembly away, but the .NET 5 runtime needs it to start. -->
+    <TrimmerRootAssembly Include="System.Private.Runtime.InteropServices.JavaScript" />
+  </ItemGroup>
+
 </Project>
